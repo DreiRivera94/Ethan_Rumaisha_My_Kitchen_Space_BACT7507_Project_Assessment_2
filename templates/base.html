@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MyKitchenSpace: explore kitchen products and plan your own 2D kitchen.">
+  <title>{% block title %}MyKitchenSpace{% endblock %} | My Kitchen Space</title>
+  <!-- Reuse the same SVG brand mark for favicon and navigation. -->
+  <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='assets/brand/logo.svg') }}">
+  <link rel="stylesheet" href="{{ url_for('static',filename='css/style.css') }}">
+  {% block head %}{% endblock %}
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to main content</a>
+  <!-- Shared navigation is maintained once for all five pages. -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="/" aria-label="My Kitchen Space home">
+        <!-- One responsive SVG replaces the old square icon and duplicated text label. -->
+        <img src="{{ url_for('static', filename='assets/brand/logo.svg') }}" width="700" height="156" alt="MyKitchenSpace">
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="/" {% if page == 'home' %}aria-current="page"{% endif %}>Home</a>
+        <a href="/products" {% if page == 'products' %}aria-current="page"{% endif %}>Products</a>
+        <a href="/wishlist" {% if page == 'wishlist' %}aria-current="page"{% endif %}>Wishlist <span id="wish-count" class="count-pill">0</span></a>
+        <a href="/canvas" {% if page == 'canvas' %}aria-current="page"{% endif %}>Kitchen Canvas</a>
+        <a href="/gallery" {% if page == 'gallery' %}aria-current="page"{% endif %}>My Gallery</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content">{% block content %}{% endblock %}</main>
+  <!-- One accessible status area is reused for errors and success messages. -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div><strong>MyKitchenSpace</strong><p>Discover it. Arrange it. Make it yours.</p></div>
+    </div>
+  </footer>
+  <script type="module" src="{{ url_for('static',filename='js/app.js') }}"></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

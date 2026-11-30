@@ -1,0 +1,1102 @@
+/* Shared colors and spacing preserve the original calm cream-and-olive design. */
+:root {
+  --cream: #f8f7f2;
+  --olive: #526548;
+  --olive-dark: #2f4030;
+  --sage: #e7ece3;
+  --sand: #efede7;
+  --white: #fff;
+  --text: #263127;
+  --muted: #697569;
+  --line: #dedfd9;
+  --danger: #a3463b;
+  --radius: 14px;
+  --shadow: 0 16px 40px rgba(35, 44, 36, .09)
+}
+
+* {
+  box-sizing: border-box
+}
+
+html {
+  scroll-behavior: smooth
+}
+
+body {
+  margin: 0;
+  font: 15px/1.6 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: var(--cream);
+  color: var(--text)
+}
+
+a {
+  text-decoration: none;
+  color: inherit
+}
+
+button,
+input,
+select {
+  font: inherit
+}
+
+button {
+  cursor: pointer
+}
+
+img {
+  display: block;
+  max-width: 100%
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.13;
+  letter-spacing: -.036em
+}
+
+h1 {
+  font-size: clamp(2.5rem, 5vw, 4.8rem)
+}
+
+h2 {
+  font-size: clamp(1.65rem, 3vw, 2.45rem)
+}
+
+h3 {
+  font-size: 1.08rem
+}
+
+.container {
+  max-width: 1210px;
+  width: calc(100% - 48px);
+  margin: 0 auto
+}
+
+.muted {
+  color: var(--muted)
+}
+
+.eyebrow {
+  font-size: .73rem;
+  letter-spacing: .16em;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: var(--olive);
+  margin-bottom: 12px
+}
+
+.tiny-note {
+  font-size: .83rem;
+  color: var(--muted)
+}
+
+/* Navigation, focus indicators, and footer are shared across every page. */
+.site-header {
+  background: #fff;
+  border-bottom: 1px solid #e9e9e3;
+  position: relative;
+  z-index: 3
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  min-height: 84px
+}
+
+/* The supplied logo is a single wide SVG and should never be cropped. */
+.brand {
+  display: inline-flex;
+  align-items: center;
+  flex: 0 1 290px;
+  min-width: 0;
+}
+
+.brand img {
+  display: block;
+  width: clamp(178px, 23vw, 290px);
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 700 / 156;
+  object-fit: contain;
+}
+
+.main-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  align-items: center
+}
+
+.main-nav a {
+  font-size: .86rem;
+  color: #4c594b;
+  font-weight: 650;
+  padding: 10px 12px;
+  border-radius: 10px;
+  white-space: nowrap
+}
+
+.main-nav a:hover,
+.main-nav a[aria-current="page"] {
+  background: var(--sage);
+  color: var(--olive-dark)
+}
+
+.count-pill {
+  display: inline-block;
+  margin-left: 3px;
+  background: var(--olive);
+  color: #fff;
+  border-radius: 30px;
+  padding: 1px 7px;
+  font-size: .72rem
+}
+
+.site-footer {
+  border-top: 1px solid var(--line);
+  background: #fff;
+  padding: 35px 0
+}
+
+.footer-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  color: var(--muted);
+  font-size: .84rem
+}
+
+.footer-content strong {
+  color: var(--text);
+  font-size: 1.12rem
+}
+
+.footer-content p {
+  margin: 2px 0 0
+}
+
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 10px;
+  background: #fff;
+  z-index: 100;
+  padding: 10px
+}
+
+.skip-link:focus {
+  top: 10px
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid #97b391;
+  outline-offset: 3px
+}
+
+/* Primary and secondary actions use a reusable button component. */
+.button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  border: 1px solid var(--olive);
+  background: var(--olive);
+  color: #fff;
+  padding: 11px 23px;
+  min-height: 44px;
+  border-radius: 9px;
+  font-weight: 750;
+  font-size: .9rem;
+  text-align: center;
+  transition: background .16s, transform .16s
+}
+
+.button:hover {
+  background: var(--olive-dark);
+  transform: translateY(-1px)
+}
+
+.button-secondary {
+  background: #fff;
+  color: var(--olive)
+}
+
+.button-secondary:hover {
+  background: var(--sage);
+  color: var(--olive-dark)
+}
+
+.button-danger {
+  border-color: #dfb5ac;
+  background: #fff;
+  color: var(--danger)
+}
+
+.button-danger:hover {
+  background: #fff0ef;
+  color: #882a24
+}
+
+.button-small {
+  min-height: 36px;
+  padding: 8px 14px;
+  font-size: .8rem
+}
+
+.button-full {
+  width: 100%
+}
+
+.button:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+  transform: none
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center
+}
+
+.text-link {
+  color: var(--olive);
+  font-size: .91rem;
+  font-weight: 750;
+  white-space: nowrap
+}
+
+/* Landing page: introduction, inspiration photo, feature cards, call to action. */
+.hero {
+  background: linear-gradient(125deg, #faf8f2, #edf0e7);
+  padding: 64px 0 85px
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center
+}
+
+.hero-content {
+  padding: 24px 0
+}
+
+.hero-content h1 {
+  max-width: 570px;
+  margin-bottom: 25px
+}
+
+.hero-content h1 em {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  color: var(--olive)
+}
+
+.hero-content>p:not(.eyebrow) {
+  max-width: 500px;
+  color: var(--muted);
+  font-size: 1.06rem;
+  line-height: 1.9
+}
+
+.hero-content .tiny-note {
+  font-size: .81rem !important;
+  margin-top: 20px
+}
+
+.hero-image {
+  position: relative
+}
+
+.hero-image>img {
+  width: 100%;
+  height: 425px;
+  object-fit: cover;
+  border-radius: 18px;
+  box-shadow: var(--shadow)
+}
+
+.floating-note {
+  position: absolute;
+  right: -18px;
+  bottom: -20px;
+  background: #fff;
+  border-radius: 13px;
+  padding: 16px 21px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 2px
+}
+
+.floating-note span {
+  font-size: .8rem;
+  color: var(--muted)
+}
+
+.section {
+  padding: 66px 0
+}
+
+.section-alt {
+  background: #f0eee8
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 22px;
+  margin-bottom: 28px
+}
+
+.section-heading h2 {
+  margin-bottom: 0
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px
+}
+
+.step-card {
+  background: #fff;
+  padding: 30px;
+  border: 1px solid #e8e8e0;
+  border-radius: var(--radius)
+}
+
+.step-card p {
+  color: var(--muted);
+  margin-bottom: 0
+}
+
+.step-number {
+  display: block;
+  font: 44px Georgia, serif;
+  color: #afbdab;
+  margin-bottom: 20px
+}
+
+.cta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 22px
+}
+
+.cta h2 {
+  margin-bottom: 8px
+}
+
+.cta p:last-child {
+  margin-bottom: 0;
+  color: var(--muted)
+}
+
+/* Catalogue pages render product and gallery cards from the Flask API. */
+.page-banner {
+  background: linear-gradient(110deg, #e6ece0, #f5f2e9);
+  padding: 53px 0
+}
+
+.page-banner h1 {
+  font-size: clamp(2.2rem, 4.2vw, 3.55rem);
+  margin-bottom: 12px
+}
+
+.page-banner p:last-child {
+  color: var(--muted);
+  margin: 0
+}
+
+.filters {
+  display: flex;
+  align-items: end;
+  gap: 17px;
+  flex-wrap: wrap;
+  margin-bottom: 26px
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 170px;
+  font-weight: 650;
+  font-size: .82rem;
+  color: #435443
+}
+
+.field input,
+.field select {
+  border: 1px solid #d5dcd2;
+  border-radius: 9px;
+  background: #fff;
+  color: var(--text);
+  height: 43px;
+  padding: 9px 12px;
+  width: 100%
+}
+
+.search-field {
+  width: min(340px, 100%)
+}
+
+.result-count {
+  margin-left: auto;
+  color: var(--muted);
+  padding-bottom: 12px;
+  font-size: .84rem
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px
+}
+
+.feature-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr))
+}
+
+.product-card,
+.design-card {
+  background: #fff;
+  border: 1px solid #e6e6df;
+  border-radius: var(--radius);
+  overflow: hidden;
+  min-width: 0;
+  box-shadow: 0 5px 20px rgba(22, 28, 20, .035)
+}
+
+.product-visual {
+  background: #f5f4f0;
+  position: relative;
+  padding: 13px;
+  min-height: 225px;
+  display: flex;
+  align-items: center;
+  justify-content: center
+}
+
+.product-visual img {
+  height: 205px;
+  width: 100%;
+  object-fit: contain
+}
+
+.heart {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  border: 1px solid #e5e5de;
+  background: #fff;
+  color: #6c786a;
+  border-radius: 50%;
+  width: 39px;
+  height: 39px;
+  line-height: 1;
+  font-size: 1.55rem;
+  display: grid;
+  place-items: center
+}
+
+.heart.liked {
+  color: #b24d58;
+  background: #fff1f3
+}
+
+.product-info {
+  padding: 19px
+}
+
+.product-info .eyebrow {
+  font-size: .68rem;
+  margin-bottom: 7px
+}
+
+.product-info h3 {
+  margin: 0 0 9px;
+  min-height: 40px
+}
+
+.product-info p.description {
+  font-size: .83rem;
+  color: var(--muted);
+  line-height: 1.53;
+  margin-bottom: 13px;
+  min-height: 53px
+}
+
+.price {
+  font-size: 1.08rem;
+  font-weight: 760;
+  display: block;
+  margin-bottom: 14px
+}
+
+.card-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap
+}
+
+.card-actions select {
+  flex: 1;
+  min-width: 90px;
+  width: 100px;
+  max-width: 100%;
+  border: 1px solid var(--line);
+  background: #fff;
+  padding: 8px;
+  border-radius: 8px;
+  font-size: .83rem;
+  height: 36px
+}
+
+.card-actions .button {
+  flex: 1
+}
+
+.empty {
+  grid-column: 1/-1;
+  text-align: center;
+  background: #fff;
+  border: 1px dashed #c7d0c4;
+  border-radius: var(--radius);
+  padding: 65px 24px
+}
+
+.empty h3 {
+  font-size: 1.45rem
+}
+
+.empty p {
+  color: var(--muted)
+}
+
+.empty .button {
+  margin-top: 6px
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 23px
+}
+
+.design-preview {
+  height: 225px;
+  background: linear-gradient(120deg, #e5e9e0, #f1ede5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted)
+}
+
+.design-preview img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover
+}
+
+.design-info {
+  padding: 21px
+}
+
+.design-info h3 {
+  margin-bottom: 5px
+}
+
+.design-info p {
+  font-size: .84rem;
+  color: var(--muted)
+}
+
+.design-actions {
+  display: flex;
+  gap: 9px;
+  flex-wrap: wrap
+}
+
+/* Editor: searchable wishlist on the left, responsive 1000x600 logical canvas on the right. */
+.editor-banner {
+  background: #eef1e9;
+  border-bottom: 1px solid #dfe6dc;
+  padding: 31px 0
+}
+
+.editor-banner-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px
+}
+
+.editor-banner h1 {
+  font-size: clamp(2rem, 3vw, 2.65rem);
+  margin-bottom: 5px
+}
+
+.editor-banner p:last-child {
+  margin-bottom: 0;
+  color: var(--muted)
+}
+
+.editor-layout {
+  display: grid;
+  grid-template-columns: 275px minmax(0, 1fr);
+  gap: 18px;
+  padding-top: 26px;
+  padding-bottom: 58px
+}
+
+.editor-sidebar {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  display: flex;
+  flex-direction: column;
+  height: 725px;
+  min-height: 0
+}
+
+.panel-title {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  padding: 20px 17px 12px
+}
+
+.panel-title h2 {
+  font-size: 1.17rem;
+  margin: 0 0 3px
+}
+
+.panel-title p {
+  font-size: .75rem;
+  color: var(--muted);
+  margin: 0
+}
+
+.panel-title>span {
+  background: var(--sage);
+  border-radius: 20px;
+  padding: 4px 10px;
+  font-size: .75rem;
+  color: var(--olive)
+}
+
+.editor-products {
+  padding: 5px 10px 16px;
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto
+}
+
+.editor-product {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 9px;
+  background: #faf9f6;
+  border: 1px solid #e9e8e1;
+  border-radius: 10px;
+  margin-bottom: 9px;
+  cursor: grab
+}
+
+.editor-product img {
+  height: 76px;
+  width: 65px;
+  object-fit: contain;
+  flex-shrink: 0
+}
+
+.editor-product-details {
+  flex: 1;
+  min-width: 0
+}
+
+.editor-product-details strong {
+  display: block;
+  font-size: .79rem;
+  line-height: 1.3
+}
+
+.editor-product-details small {
+  color: var(--muted);
+  font-size: .72rem
+}
+
+.editor-product button {
+  background: var(--olive);
+  color: #fff;
+  border: 0;
+  border-radius: 8px;
+  font-size: 1.3rem;
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0
+}
+
+.sidebar-bottom {
+  border-top: 1px solid var(--line);
+  padding: 12px
+}
+
+.workspace {
+  min-width: 0
+}
+
+.workspace-panel {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 14px 16px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  margin-bottom: 12px
+}
+
+.room-controls {
+  display: flex;
+  align-items: end;
+  gap: 12px;
+  flex-wrap: wrap
+}
+
+.room-controls .field {
+  min-width: 170px
+}
+
+.file-control {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--olive);
+  border-radius: 8px;
+  padding: 8px 12px;
+  color: var(--olive);
+  background: #fff;
+  min-height: 42px;
+  font-weight: 700;
+  font-size: .83rem;
+  cursor: pointer
+}
+
+.file-control input {
+  display: none
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px
+}
+
+.canvas-shell {
+  background-color: #edf0e9;
+  background-size: cover;
+  background-position: center;
+  border: 1px solid #cbd2c6;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+  aspect-ratio: 5/3
+}
+
+.canvas-shell #konva-container {
+  width: 100%;
+  height: 100%
+}
+
+
+/* Browser pointer controls avoid unreliable SVG/Transformer hit testing. */
+.canvas-interaction-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  touch-action: none;
+}
+
+/* Each product has a transparent, movable rectangle aligned with its Konva image. */
+.canvas-item-hitbox {
+  position: absolute;
+  box-sizing: border-box;
+  transform-origin: top left;
+  border: 2px solid transparent;
+  cursor: move;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.canvas-item-hitbox.selected {
+  border-color: #22a6d6;
+  outline: 1px solid rgba(255, 255, 255, .75);
+}
+
+/* HTML buttons receive consistent browser hit areas at every zoom level. */
+.canvas-resize-anchor {
+  position: absolute;
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  background: white;
+  border: 2px solid #22a6d6;
+  border-radius: 3px;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, .22);
+  z-index: 2;
+  touch-action: none;
+  user-select: none;
+  transform: translate(-50%, -50%) rotate(var(--counter-rotation, 0deg));
+}
+
+.canvas-resize-anchor.top-left { left: 0; top: 0; cursor: nwse-resize; }
+.canvas-resize-anchor.top-right { left: 100%; top: 0; cursor: nesw-resize; }
+.canvas-resize-anchor.bottom-left { left: 0; top: 100%; cursor: nesw-resize; }
+.canvas-resize-anchor.bottom-right { left: 100%; top: 100%; cursor: nwse-resize; }
+
+.canvas-resize-anchor:hover,
+.canvas-resize-anchor:focus-visible {
+  border-color: #176987;
+  background: #eaf8fd;
+  outline: 2px solid white;
+}
+
+
+/* The round rotation handle uses the same native pointer capture as resize handles. */
+.canvas-rotate-handle {
+  position: absolute;
+  left: 50%;
+  top: -39px;
+  width: 25px;
+  height: 25px;
+  padding: 0;
+  z-index: 2;
+  border-radius: 50%;
+  border: 2px solid #22a6d6;
+  background: #fff;
+  cursor: grab;
+  touch-action: none;
+  transform: translate(-50%, -50%) rotate(var(--counter-rotation, 0deg));
+}
+
+.canvas-rotate-handle::after {
+  content: '';
+  position: absolute;
+  top: 23px;
+  left: 50%;
+  height: 26px;
+  border-left: 1px solid #22a6d6;
+  pointer-events: none;
+}
+
+.canvas-rotate-handle:hover,
+.canvas-rotate-handle:focus-visible {
+  border-color: #176987;
+  background: #eaf8fd;
+  outline: 2px solid white;
+}
+
+.canvas-footline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  justify-content: space-between;
+  margin: 10px 3px 19px;
+  color: var(--muted);
+  font-size: .8rem
+}
+
+.inspector-panel {
+  justify-content: flex-start
+}
+
+.inspector-panel .name-field {
+  flex: 1;
+  max-width: 390px
+}
+
+.editor-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap
+}
+
+.action-spacer {
+  flex: 1
+}
+
+.toast {
+  position: fixed;
+  bottom: 24px;
+  right: 25px;
+  z-index: 20;
+  max-width: min(450px, 90vw);
+  background: var(--olive-dark);
+  color: #fff;
+  border-radius: 12px;
+  padding: 14px 20px;
+  box-shadow: var(--shadow);
+  font-weight: 650
+}
+
+.toast.error {
+  background: var(--danger)
+}
+
+/* Compact breakpoints keep the app usable on tablets and small laptops. */
+@media(max-width:1020px) {
+  .nav-inner {
+    flex-wrap: wrap;
+    padding: 13px 0
+  }
+
+  .main-nav {
+    justify-content: center;
+    width: 100%
+  }
+
+  .hero-grid {
+    gap: 28px
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr))
+  }
+
+  .editor-layout {
+    grid-template-columns: 235px minmax(0, 1fr)
+  }
+}
+
+@media(max-width:760px) {
+  /* At phone widths, the logo scales without cropping or forcing horizontal scrolling. */
+  .brand { flex-basis: auto; }
+  .brand img { width: min(64vw, 255px); }
+
+  .container {
+    width: calc(100% - 28px)
+  }
+
+  .hero {
+    padding: 32px 0 45px
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr
+  }
+
+  .hero-image>img {
+    height: 300px
+  }
+
+  .floating-note {
+    right: 8px
+  }
+
+  .steps-grid {
+    grid-template-columns: 1fr
+  }
+
+  .product-grid,
+  .feature-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr))
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr))
+  }
+
+  .editor-layout {
+    grid-template-columns: 1fr
+  }
+
+  .editor-sidebar {
+    height: auto;
+    max-height: 315px
+  }
+
+  .editor-products {
+    min-height: 130px
+  }
+
+  .footer-content {
+    flex-direction: column;
+    align-items: flex-start
+  }
+
+  .cta {
+    flex-direction: column;
+    align-items: flex-start
+  }
+}
+
+@media(max-width:480px) {
+  .main-nav a {
+    font-size: .77rem;
+    padding: 8px 7px
+  }
+
+  .product-grid,
+  .feature-grid,
+  .gallery-grid {
+    grid-template-columns: 1fr
+  }
+
+  .filters .field {
+    width: 100%
+  }
+
+  .result-count {
+    margin-left: 0
+  }
+
+  .room-controls {
+    width: 100%
+  }
+
+  .room-controls .field {
+    width: 100%
+  }
+
+  .editor-actions .button {
+    flex: 1
+  }
+
+  .editor-banner-inner {
+    align-items: start;
+    flex-direction: column
+  }
+
+  .canvas-footline {
+    font-size: .7rem
+  }
+}

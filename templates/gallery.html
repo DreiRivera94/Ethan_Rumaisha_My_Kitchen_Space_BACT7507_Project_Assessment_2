@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block title %}My Kitchen Gallery{% endblock %}
+{% block content %}
+<section class="page-banner"><div class="container"><p class="eyebrow">YOUR CREATIVE COLLECTION</p><h1>My Kitchen Gallery</h1><p>Revisit, edit, or delete your saved room designs.</p></div></section>
+<section class="section"><div class="container">
+  <div class="section-heading"><h2>Saved kitchen designs</h2><a class="button button-small" href="/canvas">Create another kitchen</a></div>
+  <div id="gallery-grid" class="gallery-grid" aria-live="polite"></div>
+</div></section>
+{% endblock %}
+{% block scripts %}<script type="module" src="{{ url_for('static',filename='js/gallery.js') }}"></script>{% endblock %}
