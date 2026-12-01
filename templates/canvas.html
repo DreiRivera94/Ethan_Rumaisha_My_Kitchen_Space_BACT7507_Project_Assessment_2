@@ -1,0 +1,50 @@
+{% extends 'base.html' %}
+{% block title %}Kitchen Canvas{% endblock %}
+{% block head %}
+<!-- Konva handles drag/resize/rotate; browser requires internet for the pinned library. -->
+<script defer src="https://cdn.jsdelivr.net/npm/konva@9.3.22/konva.min.js"></script>
+{% endblock %}
+{% block content %}
+<section class="editor-banner"><div class="container editor-banner-inner"><div><p class="eyebrow">MY KITCHEN DESIGNER</p><h1>Bring your kitchen to life.</h1><p>Drag pieces into the room, transform them, and save your layout.</p></div><a class="text-link" href="/gallery">View My Gallery ↗</a></div></section>
+<div class="container editor-layout">
+  <!-- Wishlist-driven sidebar: the selected product color is stored in MySQL. -->
+  <aside class="editor-sidebar">
+    <div class="panel-title"><div><h2>Your products</h2><p>Saved favourites from your wishlist</p></div><span id="sidebar-count">0</span></div>
+    <div id="editor-products" class="editor-products"></div>
+    <div class="sidebar-bottom"><a class="button button-secondary button-full" href="/products">+ Add favourites</a></div>
+  </aside>
+  <div class="workspace">
+    <!-- Room selection includes built-in templates and uploaded kitchen photos. -->
+    <div class="workspace-panel">
+      <div class="room-controls">
+        <label class="field">Room template<select id="room-template"></select></label>
+        <label class="file-control">Upload room photo<input id="room-upload" type="file" accept="image/png,image/jpeg,image/webp"></label>
+      </div>
+      <div class="toolbar">
+        <button class="button button-secondary button-small" type="button" id="rotate-left">↶ Rotate</button>
+        <button class="button button-secondary button-small" type="button" id="rotate-right">Rotate ↷</button>
+        <button class="button button-secondary button-small" type="button" id="flip-horizontal" title="Mirror the selected product">⇄ Flip horizontal</button>
+        <button class="button button-danger button-small" type="button" id="delete-item">Delete item</button>
+      </div>
+    </div>
+    <!-- Konva shapes live above a regular HTML background for efficient resizing. -->
+    <div id="canvas-shell" class="canvas-shell">
+      <div id="konva-container" aria-label="2D kitchen product renderer"></div>
+      <!-- Clickable product rectangles and resize buttons sit above the SVG canvas. -->
+      <div id="canvas-interaction-layer" class="canvas-interaction-layer" aria-label="Kitchen product selection and resizing controls"></div>
+    </div>
+    <div class="canvas-footline"><span id="canvas-status" role="status" aria-live="polite">Preparing editor…</span><span>Tip: Drag a product to move it, use any corner to resize, or flip it horizontally.</span></div>
+    <div class="workspace-panel inspector-panel">
+      <label class="field name-field">Design name<input id="design-name" maxlength="80" value="Untitled kitchen" placeholder="My new kitchen"></label>
+      <label class="field">Selected color<select id="selected-color" disabled><option>Select an item</option></select></label>
+    </div>
+    <div class="editor-actions">
+      <button class="button button-secondary" id="new-design" type="button">Start new</button>
+      <span class="action-spacer"></span>
+      <button class="button button-secondary" id="save-draft" type="button">Save draft</button>
+      <button class="button" id="save-design" type="button">Save to Gallery</button>
+    </div>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}<script type="module" src="{{ url_for('static',filename='js/canvas.js', v='5') }}"></script>{% endblock %}

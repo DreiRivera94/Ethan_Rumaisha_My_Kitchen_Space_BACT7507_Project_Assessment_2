@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% block title %}Browse Products{% endblock %}
+{% block content %}
+<section class="page-banner">
+  <div class="container">
+    <p class="eyebrow">THE KITCHEN COLLECTION</p>
+    <h1>Find pieces for your space.</h1>
+    <p>Browse stylish essentials, choose a color, and save what you love.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <!-- Filters call Flask; product information is never hardcoded in JavaScript. -->
+    <div class="filters">
+      <label class="field search-field">Search products<input id="search" type="search" maxlength="70"
+          placeholder="e.g. oven, chair, mug" autocomplete="off"></label>
+      <label class="field">Category<select id="category">
+          <option value="">All categories</option>
+        </select></label>
+      <span id="result-count" class="result-count" aria-live="polite">Loading…</span>
+    </div>
+    <div id="product-grid" class="product-grid" aria-live="polite"></div>
+  </div>
+</section>
+{% endblock %}
+{% block scripts %}
+<script type="module" src="{{ url_for('static',filename='js/products.js') }}"></script>{% endblock %}

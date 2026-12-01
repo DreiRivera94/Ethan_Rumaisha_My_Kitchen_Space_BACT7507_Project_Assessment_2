@@ -1,0 +1,41 @@
+{% extends 'base.html' %}
+{% block title %}Home{% endblock %}
+{% block content %}
+<!-- Home page introduces the three-step kitchen planning workflow. -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-content">
+      <p class="eyebrow">DESIGN YOUR OWN SPACE</p>
+      <h1>Your kitchen, <em>your story.</em></h1>
+      <p>Find kitchen essentials you love, save your favourites, and bring the room together in our easy-to-use 2D kitchen designer.</p>
+      <div class="button-row">
+        <a class="button" href="/canvas">Start designing <span aria-hidden="true">↗</span></a>
+        <a class="button button-secondary" href="/products">Explore products</a>
+      </div>
+      <p class="tiny-note">Made for creative planning — no account required.</p>
+    </div>
+    <div class="hero-image">
+      <img src="/static/assets/backgrounds/4.webp" alt="Bright kitchen inspiration with a contemporary dining space">
+      <div class="floating-note"><strong>Make room for ideas</strong><span>Save designs and revisit them anytime.</span></div>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <div class="section-heading"><div><p class="eyebrow">HOW IT WORKS</p><h2>Design in three simple steps</h2></div></div>
+    <div class="steps-grid">
+      <article class="step-card"><span class="step-number">01</span><h3>Discover</h3><p>Browse useful furniture, appliances, and kitchen accessories.</p></article>
+      <article class="step-card"><span class="step-number">02</span><h3>Collect</h3><p>Keep your favourite products and color options on your wishlist.</p></article>
+      <article class="step-card"><span class="step-number">03</span><h3>Create</h3><p>Drag, resize, rotate, and save your custom room layout.</p></article>
+    </div>
+  </div>
+</section>
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-heading"><div><p class="eyebrow">SHOP THE LOOK</p><h2>Find your inspiration</h2></div><a class="text-link" href="/products">View all products ↗</a></div>
+    <div id="featured-products" class="product-grid feature-grid"><p class="muted">Loading kitchen products…</p></div>
+  </div>
+</section>
+<section class="section"><div class="container cta"><div><p class="eyebrow">BRING IT TO LIFE</p><h2>Ready to design your space?</h2><p>Choose a room, add your favourites, and make it yours.</p></div><a class="button" href="/canvas">Open Kitchen Canvas</a></div></section>
+{% endblock %}
+{% block scripts %}<script type="module" src="{{ url_for('static',filename='js/home.js') }}"></script>{% endblock %}
