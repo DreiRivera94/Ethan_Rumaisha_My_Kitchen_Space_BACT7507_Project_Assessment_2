@@ -1,0 +1,620 @@
+[
+  {
+    "filename": "ref_1_silver.svg",
+    "width": 358,
+    "height": 535,
+    "preview_bytes": 3232
+  },
+  {
+    "filename": "ref_1_black.svg",
+    "width": 358,
+    "height": 535,
+    "preview_bytes": 2906
+  },
+  {
+    "filename": "ref_2_silver.svg",
+    "width": 342,
+    "height": 548,
+    "preview_bytes": 3384
+  },
+  {
+    "filename": "ref_2_black.svg",
+    "width": 342,
+    "height": 548,
+    "preview_bytes": 2956
+  },
+  {
+    "filename": "ref_3_silver.svg",
+    "width": 398,
+    "height": 584,
+    "preview_bytes": 3846
+  },
+  {
+    "filename": "ref_3_black.svg",
+    "width": 398,
+    "height": 584,
+    "preview_bytes": 2788
+  },
+  {
+    "filename": "ref_4_silver.svg",
+    "width": 270,
+    "height": 554,
+    "preview_bytes": 3220
+  },
+  {
+    "filename": "ref_4_black.svg",
+    "width": 271,
+    "height": 554,
+    "preview_bytes": 2588
+  },
+  {
+    "filename": "oven_1_silver.svg",
+    "width": 396,
+    "height": 469,
+    "preview_bytes": 4482
+  },
+  {
+    "filename": "oven_1_black.svg",
+    "width": 396,
+    "height": 469,
+    "preview_bytes": 4026
+  },
+  {
+    "filename": "oven_2_silver.svg",
+    "width": 358,
+    "height": 554,
+    "preview_bytes": 5816
+  },
+  {
+    "filename": "oven_2_black.svg",
+    "width": 358,
+    "height": 554,
+    "preview_bytes": 5046
+  },
+  {
+    "filename": "oven_3_silver.svg",
+    "width": 364,
+    "height": 488,
+    "preview_bytes": 10778
+  },
+  {
+    "filename": "oven_3_black.svg",
+    "width": 366,
+    "height": 488,
+    "preview_bytes": 4688
+  },
+  {
+    "filename": "oven_4_silver.svg",
+    "width": 393,
+    "height": 499,
+    "preview_bytes": 3872
+  },
+  {
+    "filename": "oven_4_black.svg",
+    "width": 393,
+    "height": 498,
+    "preview_bytes": 4860
+  },
+  {
+    "filename": "counter_1_brown.svg",
+    "width": 452,
+    "height": 323,
+    "preview_bytes": 2776
+  },
+  {
+    "filename": "counter_1_grey.svg",
+    "width": 452,
+    "height": 323,
+    "preview_bytes": 1456
+  },
+  {
+    "filename": "counter_1_black.svg",
+    "width": 452,
+    "height": 323,
+    "preview_bytes": 2618
+  },
+  {
+    "filename": "counter_2_brown.svg",
+    "width": 414,
+    "height": 272,
+    "preview_bytes": 4770
+  },
+  {
+    "filename": "counter_2_grey.svg",
+    "width": 414,
+    "height": 272,
+    "preview_bytes": 2004
+  },
+  {
+    "filename": "counter_2_black.svg",
+    "width": 414,
+    "height": 272,
+    "preview_bytes": 4208
+  },
+  {
+    "filename": "counter_3_brown.svg",
+    "width": 458,
+    "height": 238,
+    "preview_bytes": 1482
+  },
+  {
+    "filename": "counter_3_black.svg",
+    "width": 458,
+    "height": 238,
+    "preview_bytes": 1546
+  },
+  {
+    "filename": "counter_3_grey.svg",
+    "width": 458,
+    "height": 238,
+    "preview_bytes": 1560
+  },
+  {
+    "filename": "counter_4_brown.svg",
+    "width": 414,
+    "height": 213,
+    "preview_bytes": 1304
+  },
+  {
+    "filename": "counter_4_black.svg",
+    "width": 414,
+    "height": 213,
+    "preview_bytes": 1088
+  },
+  {
+    "filename": "counter_4_grey.svg",
+    "width": 414,
+    "height": 213,
+    "preview_bytes": 1040
+  },
+  {
+    "filename": "dining_table_1_brown.svg",
+    "width": 438,
+    "height": 206,
+    "preview_bytes": 1162
+  },
+  {
+    "filename": "dining_table_1_black.svg",
+    "width": 438,
+    "height": 206,
+    "preview_bytes": 882
+  },
+  {
+    "filename": "dining_table_1_grey.svg",
+    "width": 438,
+    "height": 206,
+    "preview_bytes": 814
+  },
+  {
+    "filename": "dining_table_2_brown.svg",
+    "width": 472,
+    "height": 211,
+    "preview_bytes": 3970
+  },
+  {
+    "filename": "dining_table_2_black.svg",
+    "width": 472,
+    "height": 212,
+    "preview_bytes": 1846
+  },
+  {
+    "filename": "dining_table_2_grey.svg",
+    "width": 471,
+    "height": 211,
+    "preview_bytes": 3060
+  },
+  {
+    "filename": "dining_table_3_brown.svg",
+    "width": 400,
+    "height": 324,
+    "preview_bytes": 4768
+  },
+  {
+    "filename": "dining_table_3_black.svg",
+    "width": 400,
+    "height": 324,
+    "preview_bytes": 3836
+  },
+  {
+    "filename": "dining_table_3_grey.svg",
+    "width": 400,
+    "height": 324,
+    "preview_bytes": 5006
+  },
+  {
+    "filename": "dining_table_4_brown.svg",
+    "width": 442,
+    "height": 263,
+    "preview_bytes": 10138
+  },
+  {
+    "filename": "dining_table_4_black.svg",
+    "width": 442,
+    "height": 263,
+    "preview_bytes": 7588
+  },
+  {
+    "filename": "dining_table_4_grey.svg",
+    "width": 442,
+    "height": 263,
+    "preview_bytes": 10532
+  },
+  {
+    "filename": "dining_chair_1_brown.svg",
+    "width": 224,
+    "height": 350,
+    "preview_bytes": 3494
+  },
+  {
+    "filename": "dining_chair_1_black.svg",
+    "width": 224,
+    "height": 350,
+    "preview_bytes": 3510
+  },
+  {
+    "filename": "dining_chair_1_grey.svg",
+    "width": 224,
+    "height": 350,
+    "preview_bytes": 4422
+  },
+  {
+    "filename": "dining_chair_2_brown.svg",
+    "width": 240,
+    "height": 341,
+    "preview_bytes": 6426
+  },
+  {
+    "filename": "dining_chair_2_black.svg",
+    "width": 240,
+    "height": 341,
+    "preview_bytes": 5528
+  },
+  {
+    "filename": "dining_chair_2_grey.svg",
+    "width": 240,
+    "height": 341,
+    "preview_bytes": 6022
+  },
+  {
+    "filename": "dining_chair_3_brown.svg",
+    "width": 221,
+    "height": 268,
+    "preview_bytes": 10190
+  },
+  {
+    "filename": "dining_chair_3_black.svg",
+    "width": 221,
+    "height": 268,
+    "preview_bytes": 8890
+  },
+  {
+    "filename": "dining_chair_3_grey.svg",
+    "width": 221,
+    "height": 268,
+    "preview_bytes": 9128
+  },
+  {
+    "filename": "dining_chair_4_brown.svg",
+    "width": 216,
+    "height": 299,
+    "preview_bytes": 4230
+  },
+  {
+    "filename": "dining_chair_4_black.svg",
+    "width": 216,
+    "height": 299,
+    "preview_bytes": 3340
+  },
+  {
+    "filename": "dining_chair_4_grey.svg",
+    "width": 216,
+    "height": 299,
+    "preview_bytes": 3372
+  },
+  {
+    "filename": "dishwasher_1_silver.svg",
+    "width": 280,
+    "height": 380,
+    "preview_bytes": 1548
+  },
+  {
+    "filename": "dishwasher_1_black.svg",
+    "width": 280,
+    "height": 380,
+    "preview_bytes": 1372
+  },
+  {
+    "filename": "dishwasher_2_silver.svg",
+    "width": 271,
+    "height": 366,
+    "preview_bytes": 1830
+  },
+  {
+    "filename": "dishwasher_2_black.svg",
+    "width": 271,
+    "height": 366,
+    "preview_bytes": 1754
+  },
+  {
+    "filename": "microwave_1_silver.svg",
+    "width": 342,
+    "height": 226,
+    "preview_bytes": 3084
+  },
+  {
+    "filename": "microwave_1_black.svg",
+    "width": 342,
+    "height": 226,
+    "preview_bytes": 2986
+  },
+  {
+    "filename": "microwave_2_silver.svg",
+    "width": 327,
+    "height": 197,
+    "preview_bytes": 7784
+  },
+  {
+    "filename": "microwave_2_black.svg",
+    "width": 328,
+    "height": 196,
+    "preview_bytes": 7442
+  },
+  {
+    "filename": "microwave_3_silver.svg",
+    "width": 414,
+    "height": 253,
+    "preview_bytes": 4518
+  },
+  {
+    "filename": "microwave_3_black.svg",
+    "width": 414,
+    "height": 253,
+    "preview_bytes": 4296
+  },
+  {
+    "filename": "range_hood_1_silver.svg",
+    "width": 415,
+    "height": 325,
+    "preview_bytes": 2966
+  },
+  {
+    "filename": "range_hood_1_black.svg",
+    "width": 415,
+    "height": 325,
+    "preview_bytes": 2416
+  },
+  {
+    "filename": "range_hood_2_silver.svg",
+    "width": 426,
+    "height": 218,
+    "preview_bytes": 1756
+  },
+  {
+    "filename": "range_hood_2_black.svg",
+    "width": 426,
+    "height": 218,
+    "preview_bytes": 1478
+  },
+  {
+    "filename": "faucet_1_silver.svg",
+    "width": 360,
+    "height": 440,
+    "preview_bytes": 7290
+  },
+  {
+    "filename": "faucet_1_black.svg",
+    "width": 360,
+    "height": 438,
+    "preview_bytes": 6128
+  },
+  {
+    "filename": "kettle_1_silver.svg",
+    "width": 342,
+    "height": 342,
+    "preview_bytes": 7822
+  },
+  {
+    "filename": "kettle_2_black.svg",
+    "width": 330,
+    "height": 356,
+    "preview_bytes": 4838
+  },
+  {
+    "filename": "kettle_3_silver.svg",
+    "width": 308,
+    "height": 318,
+    "preview_bytes": 6100
+  },
+  {
+    "filename": "kettle_4_black.svg",
+    "width": 402,
+    "height": 335,
+    "preview_bytes": 5346
+  },
+  {
+    "filename": "sauce_pot_1_silver.svg",
+    "width": 418,
+    "height": 215,
+    "preview_bytes": 5502
+  },
+  {
+    "filename": "sauce_pot_2_black.svg",
+    "width": 428,
+    "height": 196,
+    "preview_bytes": 5036
+  },
+  {
+    "filename": "cooking_pot_1_silver.svg",
+    "width": 414,
+    "height": 307,
+    "preview_bytes": 4408
+  },
+  {
+    "filename": "cooking_pot_2_black.svg",
+    "width": 393,
+    "height": 298,
+    "preview_bytes": 7926
+  },
+  {
+    "filename": "frying_pan_1_silver.svg",
+    "width": 414,
+    "height": 215,
+    "preview_bytes": 3840
+  },
+  {
+    "filename": "frying_pan_2_black.svg",
+    "width": 428,
+    "height": 234,
+    "preview_bytes": 4856
+  },
+  {
+    "filename": "fruit_basket_1_brown.svg",
+    "width": 353,
+    "height": 163,
+    "preview_bytes": 11250
+  },
+  {
+    "filename": "fruit_basket_1_black.svg",
+    "width": 353,
+    "height": 163,
+    "preview_bytes": 7586
+  },
+  {
+    "filename": "fruit_basket_1_white.svg",
+    "width": 353,
+    "height": 163,
+    "preview_bytes": 10872
+  },
+  {
+    "filename": "flower_pot_1.svg",
+    "width": 378,
+    "height": 364,
+    "preview_bytes": 17038
+  },
+  {
+    "filename": "flower_pot_2.svg",
+    "width": 362,
+    "height": 336,
+    "preview_bytes": 19828
+  },
+  {
+    "filename": "flower_pot_3.svg",
+    "width": 281,
+    "height": 373,
+    "preview_bytes": 23614
+  },
+  {
+    "filename": "flower_pot_4.svg",
+    "width": 322,
+    "height": 455,
+    "preview_bytes": 22548
+  },
+  {
+    "filename": "espresso_machine_1_silver.svg",
+    "width": 402,
+    "height": 456,
+    "preview_bytes": 13844
+  },
+  {
+    "filename": "espresso_machine_2_silver.svg",
+    "width": 322,
+    "height": 453,
+    "preview_bytes": 9318
+  },
+  {
+    "filename": "knife_holder_set_1_brown.svg",
+    "width": 218,
+    "height": 378,
+    "preview_bytes": 6976
+  },
+  {
+    "filename": "knife_holder_set_1_grey.svg",
+    "width": 218,
+    "height": 378,
+    "preview_bytes": 5258
+  },
+  {
+    "filename": "cookware_set_1_brown.svg",
+    "width": 398,
+    "height": 452,
+    "preview_bytes": 14884
+  },
+  {
+    "filename": "cookware_set_1_grey.svg",
+    "width": 398,
+    "height": 452,
+    "preview_bytes": 10294
+  },
+  {
+    "filename": "mason_jar_1.svg",
+    "width": 275,
+    "height": 442,
+    "preview_bytes": 9610
+  },
+  {
+    "filename": "mason_jar_2.svg",
+    "width": 371,
+    "height": 429,
+    "preview_bytes": 13450
+  },
+  {
+    "filename": "mason_jar_3.svg",
+    "width": 394,
+    "height": 468,
+    "preview_bytes": 13982
+  },
+  {
+    "filename": "coffee_mug_1_white.svg",
+    "width": 368,
+    "height": 330,
+    "preview_bytes": 3416
+  },
+  {
+    "filename": "coffee_mug_1_black.svg",
+    "width": 414,
+    "height": 362,
+    "preview_bytes": 3140
+  },
+  {
+    "filename": "coffee_mug_2_red.svg",
+    "width": 414,
+    "height": 364,
+    "preview_bytes": 7010
+  },
+  {
+    "filename": "coffee_mug_2_blue.svg",
+    "width": 414,
+    "height": 364,
+    "preview_bytes": 5972
+  },
+  {
+    "filename": "coffee_mug_3_pink.svg",
+    "width": 414,
+    "height": 272,
+    "preview_bytes": 6160
+  },
+  {
+    "filename": "coffee_mug_3_brown.svg",
+    "width": 414,
+    "height": 272,
+    "preview_bytes": 6642
+  },
+  {
+    "filename": "glass_1.svg",
+    "width": 201,
+    "height": 390,
+    "preview_bytes": 7578
+  },
+  {
+    "filename": "glass_2.svg",
+    "width": 250,
+    "height": 407,
+    "preview_bytes": 10628
+  },
+  {
+    "filename": "glass_3.svg",
+    "width": 268,
+    "height": 416,
+    "preview_bytes": 9120
+  }
+]
