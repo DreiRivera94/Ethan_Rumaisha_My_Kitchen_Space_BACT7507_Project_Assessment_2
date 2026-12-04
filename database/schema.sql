@@ -65,6 +65,7 @@ CREATE TABLE IF NOT EXISTS design_items (
   width DECIMAL(9,2) NOT NULL,
   height DECIMAL(9,2) NOT NULL,
   rotation DECIMAL(8,2) NOT NULL DEFAULT 0,
+  flipped BOOLEAN NOT NULL DEFAULT FALSE,
   KEY ix_design_items (design_id, item_order),
   CONSTRAINT fk_item_design FOREIGN KEY (design_id)
     REFERENCES designs(id) ON DELETE CASCADE,

@@ -1,4 +1,3 @@
--- MyKitchenSpace sample data: import after schema.sql (MySQL 8+).
 -- Existing saved wishlist variants/design items are preserved by stable variant IDs.
 USE mykitchenspace;
 
